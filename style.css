@@ -1,0 +1,306 @@
+/* ===== NAVBAR ===== */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #0f172a;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 12%;
+}
+
+.logo {
+    color: white;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+/* NAV LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* HAMBURGER */
+.hamburger {
+    display: none;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+
+/* ===== RESET ===== */
+* {
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    padding: 60px 12%;
+}
+
+/* ===== HERO ===== */
+#hero {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 100px 12%;
+    margin-top: 70px;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+#hero p {
+    font-size: 1.2rem;
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    color: #0f172a;
+    margin-bottom: 20px;
+}
+
+/* ===== SKILLS ===== */
+#skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+#skills li {
+    background: #e2e8f0;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+/* ===== PROJECTS GRID ===== */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 5px solid #2563eb;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #0f172a;
+}
+
+.project-desc {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+
+/* ===== LINKS ===== */
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ===== CONTACT ===== */
+#contact p {
+    margin: 8px 0;
+}
+
+/* ===== TABLET & MOBILE ===== */
+@media (max-width: 768px) {
+    .nav-container {
+        padding: 15px 8%;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #0f172a;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        display: none;
+        padding: 20px 0;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    section {
+        padding: 40px 8%;
+    }
+
+    #hero {
+        padding: 80px 8%;
+    }
+
+    #hero h1 {
+        font-size: 2.2rem;
+    }
+
+    #hero p {
+        font-size: 1rem;
+    }
+}
+
+/* ===== SMALL MOBILE ===== */
+@media (max-width: 480px) {
+
+    section {
+        padding: 30px 6%;
+    }
+
+    #hero h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===== THEME TOGGLE BUTTON ===== */
+.theme-toggle {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.3rem;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+/* ===== DARK MODE ===== */
+body.dark {
+    background-color: #020617;
+    color: #e5e7eb;
+}
+
+body.dark h2,
+body.dark h3 {
+    color: #e5e7eb;
+}
+
+body.dark section {
+    background-color: transparent;
+}
+
+body.dark .project-card {
+    background-color: #0f172a;
+    border-top-color: #38bdf8;
+}
+
+body.dark #skills li {
+    background-color: #1e293b;
+}
+
+body.dark a {
+    color: #38bdf8;
+}
+
+body.dark .navbar {
+    background-color: #020617;
+}
+
+#experience ul {
+    padding-left: 20px;
+}
+
+#experience li {
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+}
+
+.project-card strong {
+    color: #0f172a;
+}
+
+body.dark .project-card strong {
+    color: #e5e7eb;
+}
+
+/* ===== SCROLL REVEAL ANIMATIONS ===== */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Cards animate slightly faster */
+.reveal-card {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal-card.active {
+    opacity: 1;
+    transform: translateY(0);
+}
